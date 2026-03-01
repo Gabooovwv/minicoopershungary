@@ -1,19 +1,30 @@
-'use client'
+"use client";
 
-import Link from 'next/link'
-import { useState } from 'react'
-import { Menu, X, Car, FileText, History, ShoppingCart, User, LogIn } from 'lucide-react'
+import Link from "next/link";
+import { useState } from "react";
+import {
+  Menu,
+  X,
+  Car,
+  FileText,
+  History,
+  ShoppingCart,
+  User,
+  LogIn,
+  Layers,
+} from "lucide-react";
 
 export default function Header() {
-  const [isMenuOpen, setIsMenuOpen] = useState(false)
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navigation = [
-    { name: 'Főoldal', href: '/', icon: Car },
-    { name: 'Blog', href: '/blog', icon: FileText },
-    { name: 'Történelem', href: '/history', icon: History },
-    { name: 'Galéria', href: '/gallery', icon: Car },
-    { name: 'Eladó', href: '/for-sale', icon: ShoppingCart },
-  ]
+    { name: "Főoldal", href: "/", icon: Car },
+    { name: "Generációk", href: "/generations", icon: Layers },
+    // { name: "Blog", href: "/blog", icon: FileText },
+    { name: "Történelem", href: "/history", icon: History },
+    // { name: "Galéria", href: "/gallery", icon: Car },
+    // { name: "Eladó", href: "/for-sale", icon: ShoppingCart },
+  ];
 
   return (
     <header className="bg-white shadow-lg border-b-2 border-mini-green">
@@ -34,7 +45,7 @@ export default function Header() {
           {/* Desktop Navigation */}
           <nav className="hidden md:flex space-x-8">
             {navigation.map((item) => {
-              const Icon = item.icon
+              const Icon = item.icon;
               return (
                 <Link
                   key={item.name}
@@ -44,11 +55,12 @@ export default function Header() {
                   <Icon className="w-4 h-4" />
                   <span>{item.name}</span>
                 </Link>
-              )
+              );
             })}
           </nav>
 
           {/* Auth Buttons */}
+          {/*}
           <div className="hidden md:flex items-center space-x-4">
             <Link
               href="/login"
@@ -64,6 +76,7 @@ export default function Header() {
               Regisztráció
             </Link>
           </div>
+          */}
 
           {/* Mobile menu button */}
           <div className="md:hidden">
@@ -85,7 +98,7 @@ export default function Header() {
           <div className="md:hidden">
             <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t border-gray-200">
               {navigation.map((item) => {
-                const Icon = item.icon
+                const Icon = item.icon;
                 return (
                   <Link
                     key={item.name}
@@ -96,7 +109,7 @@ export default function Header() {
                     <Icon className="w-4 h-4" />
                     <span>{item.name}</span>
                   </Link>
-                )
+                );
               })}
               <div className="pt-4 border-t border-gray-200">
                 <Link
@@ -121,5 +134,5 @@ export default function Header() {
         )}
       </div>
     </header>
-  )
-} 
+  );
+}

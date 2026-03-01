@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { useState, useEffect } from 'react'
 import { useParams, useRouter } from 'next/navigation'
 import { ArrowLeft, Calendar, User, MapPin, Phone, Mail, ChevronLeft, ChevronRight, X, Check, Star } from 'lucide-react'
+import { directusAPI } from '@/lib/directus'
 
 // Mock for-sale cars data (same as main page)
 const forSaleCars = [
@@ -403,7 +404,7 @@ export default function CarDetailPage() {
             <div className="bg-white rounded-lg shadow-md overflow-hidden mb-6">
               <div className="relative">
                 <img
-                  src={car.images[currentImageIndex]}
+                  src={directusAPI.getFileUrl(car.images[currentImageIndex]) || '/images/hero.png'}
                   alt={`${car.title} - ${currentImageIndex + 1}`}
                   className="w-full h-96 object-cover cursor-pointer"
                   onClick={() => openImageViewer(currentImageIndex)}
@@ -420,7 +421,7 @@ export default function CarDetailPage() {
                     {car.images.map((image, index) => (
                       <img
                         key={index}
-                        src={image}
+                        src={directusAPI.getFileUrl(image) || '/images/hero.png'}
                         alt={`${car.title} - ${index + 1}`}
                         className={`w-20 h-16 object-cover rounded cursor-pointer border-2 transition-colors ${
                           index === currentImageIndex ? 'border-mini-green' : 'border-gray-200'
@@ -587,7 +588,7 @@ export default function CarDetailPage() {
           </button>
           <div className="relative max-w-4xl max-h-full mx-4">
             <img 
-              src={car.images[currentImageIndex]} 
+              src={directusAPI.getFileUrl(car.images[currentImageIndex]) || '/images/hero.png'} 
               alt={`${car.title} - ${currentImageIndex + 1}`} 
               className="max-w-full max-h-full object-contain" 
             />

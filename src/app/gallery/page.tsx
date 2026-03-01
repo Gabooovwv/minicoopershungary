@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { useState } from 'react'
 import { Car, ArrowLeft, User, Calendar, X, ChevronLeft, ChevronRight } from 'lucide-react'
+import { directusAPI } from '@/lib/directus'
 
 // Mock gallery data
 const galleryCars = [
@@ -192,7 +193,7 @@ export default function GalleryPage() {
               {car.images && car.images[0] && (
                 <div className="h-64 bg-gray-200 relative group cursor-pointer">
                   <img
-                    src={car.images[0]}
+                    src={directusAPI.getFileUrl(car.images[0]) || '/images/hero.png'}
                     alt={car.title}
                     className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                     onClick={() => openImageViewer(car, 0)}
@@ -262,7 +263,7 @@ export default function GalleryPage() {
                           onClick={() => openImageViewer(car, index)}
                         >
                           <img
-                            src={image}
+                            src={directusAPI.getFileUrl(image) || '/images/hero.png'}
                             alt={`${car.title} - ${index + 1}`}
                             className="w-full h-full object-cover rounded"
                           />
@@ -306,7 +307,7 @@ export default function GalleryPage() {
           {/* Main Image */}
           <div className="relative max-w-4xl max-h-full mx-4">
             <img
-              src={selectedCar.images[currentImageIndex]}
+              src={directusAPI.getFileUrl(selectedCar.images[currentImageIndex]) || '/images/hero.png'}
               alt={`${selectedCar.title} - ${currentImageIndex + 1}`}
               className="max-w-full max-h-full object-contain"
             />

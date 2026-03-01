@@ -17,7 +17,8 @@ export interface Post {
     content: string;
     excerpt?: string;
     featured_image?: string;
-    author: DirectusUser;
+    slug?: string;
+    author?: DirectusUser;
     status: string;
     date_created: string;
     date_updated: string;
@@ -88,6 +89,42 @@ class DirectusAPI {
         this.baseUrl = DIRECTUS_URL;
     }
 
+    // Helper function to convert Directus file hash to full URL
+    getFileUrl(fileId: string | null | undefined): string | null {
+        if (!fileId) return null;
+
+        // If it's already a full URL, return as is
+        if (fileId.startsWith('http://') || fileId.startsWith('https://')) {
+            return fileId;
+        }
+
+        // Try different Directus file access patterns
+        // Pattern 1: Direct assets endpoint
+        if (fileId.includes('-')) {
+            return `${this.baseUrl}/assets/${fileId}`;
+        }
+
+        // Pattern 2: Files endpoint
+        return `${this.baseUrl}/files/${fileId}`;
+    }
+
+    // Helper function to convert array of Directus file hashes to full URLs
+    getFileUrls(fileIds: string[] | null | undefined): string[] {
+        if (!fileIds || !Array.isArray(fileIds)) return [];
+
+        return fileIds.map(fileId => this.getFileUrl(fileId)).filter(url => url !== null) as string[];
+    }
+
+    // Helper function to get file info from Directus
+    async getFileInfo(fileId: string): Promise<any> {
+        try {
+            return await this.request(`/files/${fileId}`);
+        } catch (error) {
+            console.error('Error fetching file info:', error);
+            return null;
+        }
+    }
+
     private async request(endpoint: string, options: RequestInit = {}) {
         const url = `${this.baseUrl}${endpoint}`;
         const response = await fetch(url, {
@@ -116,11 +153,15 @@ class DirectusAPI {
 
     // Posts
     async getPosts(): Promise<{ data: Post[] }> {
-        return this.request('/items/posts?sort=-date_created');
+        return this.request('/items/posts?sort=-date_created&fields=*,author.*');
     }
 
     async getPost(id: string): Promise<{ data: Post }> {
-        return this.request(`/items/posts/${id}`);
+        return this.request(`/items/posts/${id}?fields=*,author.*`);
+    }
+
+    async getPostBySlug(slug: string): Promise<{ data: Post[] }> {
+        return this.request(`/items/posts?filter[slug][_eq]=${slug}&fields=*,author.*`);
     }
 
     async createPost(post: Partial<Post>): Promise<{ data: Post }> {
@@ -176,7 +217,7 @@ class DirectusAPI {
 
     // Historical Content
     async getHistoricalContent(): Promise<{ data: HistoricalContent[] }> {
-        return this.request('/items/historical_content?sort=period');
+        return this.request('/items/historical_content?sort=-date_created');
     }
 
     async getHistoricalContentItem(id: string): Promise<{ data: HistoricalContent }> {

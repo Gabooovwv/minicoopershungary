@@ -1,0 +1,173 @@
+{
+  "generations": [
+    {
+      "id": "mark-i",
+      "slug": "mark-i",
+      "name": "Mark I",
+      "typeCode": "ADO15",
+      "period": "1959–1967",
+      "shortDescription": "Az eredeti Mini, Alec Issigonis tervezte. Austin Seven és Morris Mini-Minor néven jelent meg.",
+      "description": "A Mark I Mini 1959-ben mutatkozott be a világnak, és megrevolucionálta az autóipart. Az Alec Issigonis által tervezett kocsi a British Motor Corporation (BMC) gyártásában készült. A keresztirányban elhelyezett motor és az első kerék hajtás lehetővé tette, hogy a padló 80%-a utasoknak és csomagoknak szolgáljon. 848 cm³-es motorral indult, 33 LE teljesítménnyel. 1961-ben megjelent a Cooper (997 cm³, 55 LE), 1963-tól pedig a Cooper S (1071 cm³, 70 LE), amely a Monte Carlo Rally győzelmeivel ikonná vált. A Mark I összesen körülbelül 1,19 millió példányban készült. Jellemzői: csúszóablakok, külső ajtósarkantyúk, jellegzetes \"bajusz\" hűtőrács.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Austin_7_Mini_1959.jpg/960px-Austin_7_Mini_1959.jpg",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Austin_7_Mini_1959.jpg/1280px-Austin_7_Mini_1959.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/1965_Mini_Cooper-S.jpg/1280px-1965_Mini_Cooper-S.jpg"
+      ],
+      "category": "classic",
+      "imageSource": "Wikimedia Commons – Austin 7 Mini 1959, Goodwood Festival of Speed 2011. Szerző: Sicnag (Flickr). CC BY 2.0.",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Austin_7_Mini_1959.jpg"
+    },
+    {
+      "id": "mark-ii",
+      "slug": "mark-ii",
+      "name": "Mark II",
+      "typeCode": "ADO15",
+      "period": "1967–1970",
+      "shortDescription": "Átdolgozott hűtőrács, nagyobb hátsó ablak és számos kosmetikai változtatás.",
+      "description": "A Mark II Mini 1967-ben debütált a British Motor Show-n. Legszembetűnőbb változásai: új hűtőrács, nagyobb hátsó ablak a jobb kilátásért, és számos külső-belső finomítás. Összesen kb. 429 000 Mark II Mini készült. A típus továbbra is az A-Series motorokkal készült, és a Cooper S továbbra is népszerű volt a versenyzők körében.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/1969_Morris_Mini_%28Mk2%29_%2824602451919%29.jpg/960px-1969_Morris_Mini_%28Mk2%29_%2824602451919%29.jpg",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/1969_Morris_Mini_%28Mk2%29_%2824602451919%29.jpg/1280px-1969_Morris_Mini_%28Mk2%29_%2824602451919%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/1965_Mini_Cooper-S.jpg/1280px-1965_Mini_Cooper-S.jpg"
+      ],
+      "category": "classic",
+      "imageSource": "Wikimedia Commons – 1969 Morris Mini Mk2. Szerző: Riley / NZ Car Freak (Flickr). CC BY 2.0.",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:1969_Morris_Mini_(Mk2)_(24602451919).jpg"
+    },
+    {
+      "id": "mark-iii",
+      "slug": "mark-iii",
+      "name": "Mark III",
+      "typeCode": "ADO20",
+      "period": "1969–1976",
+      "shortDescription": "Nagyobb ajtók rejtett sarkantyúkkal, szélvédőablakok a csúszóablakok helyett.",
+      "description": "A Mark III-nál a karosszéria kód ADO15-ről ADO20-ra változott (megosztva a Clubmannal). Nagyobb ajtók rejtett sarkantyúkkal, a csúszóablakokat szélvédőablakok váltották fel. A felfüggesztés visszatért a Hydrolasticról a gumikúpokra költségmegtakarítás miatt. 1969-től a Mini már önálló márkanév lett, nem Austin vagy Morris. A 1275 GT és a Clubman 1971 júniusáig megtartotta a Hydrolasticot.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/1966_Austin_Mini_Cooper_S_%2816157055528%29.jpg/960px-1966_Austin_Mini_Cooper_S_%2816157055528%29.jpg",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/1966_Austin_Mini_Cooper_S_%2816157055528%29.jpg/1280px-1966_Austin_Mini_Cooper_S_%2816157055528%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/1969_Morris_Mini_%28Mk2%29_%2824602451919%29.jpg/1280px-1969_Morris_Mini_%28Mk2%29_%2824602451919%29.jpg"
+      ],
+      "category": "classic",
+      "imageSource": "Wikimedia Commons – 1966 Austin Mini Cooper S (ex-works rally, The Italian Job). Szerző: Sicnag (Flickr). CC BY 2.0.",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:1966_Austin_Mini_Cooper_S_(16157055528).jpg"
+    },
+    {
+      "id": "mark-iv",
+      "slug": "mark-iv",
+      "name": "Mark IV",
+      "typeCode": "ADO20",
+      "period": "1976–1983",
+      "shortDescription": "Első gumiközpontos alváz, nagyobb pedálok, dupla irányjelző kar.",
+      "description": "1976-os bevezetés. Elülső gumiközpontos alvázzal, nagyobb hátsó perselyekkel csillapították a zajt és javították a finomságot. Dupla karos irányjelző és ablaktörlő, nagyobb pedálok. 1977-től a hátsó lámpablokkokba visszapillantó lámpa került. 1979-ben megjelent a Mini City (alap) és az 850 SDL, majd az 1100 Special limitált széria. 1980-ban az A-Plus motor (Metro) 998 cm³-es változata lett az egyetlen motor.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/1977_Leyland_Mini_1000_Mk_IV_%2833289369728%29.jpg/960px-1977_Leyland_Mini_1000_Mk_IV_%2833289369728%29.jpg",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/1977_Leyland_Mini_1000_Mk_IV_%2833289369728%29.jpg/1280px-1977_Leyland_Mini_1000_Mk_IV_%2833289369728%29.jpg"
+      ],
+      "category": "classic",
+      "imageSource": "Wikimedia Commons – 1977 Leyland Mini 1000 Mk IV. Szerző: Sicnag (Flickr). CC BY 2.0.",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:1977_Leyland_Mini_1000_Mk_IV_(33289369728).jpg"
+    },
+    {
+      "id": "mark-v-vii",
+      "slug": "mark-v-vii",
+      "name": "Mark V, VI, VII",
+      "typeCode": "ADO20",
+      "period": "1984–2000",
+      "shortDescription": "Utolsó évtizedek: 12 colos felnik, A-Plus motorok, Rover Mini név.",
+      "description": "A Mark V (1984–1990), Mark VI (1990–1996) és Mark VII (1996–2000) az eredeti Mini utolsó korszakát jelenti. 12 colos felnik, tárcsafék elöl, továbbfejlesztett A-Plus motorok. 1994-ben a BMW vásárolta a Rover csoportot (Mini is). 2000 októberében az utolsó eredeti Mini gördült ki a Longbridge gyárból – több mint 5,3 millió összesen. A Rover Mini név alatt készült az utolsó években.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Rover_Mini_Cooper_2000_%28X411JOP%29.jpg/960px-Rover_Mini_Cooper_2000_%28X411JOP%29.jpg",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Rover_Mini_Cooper_2000_%28X411JOP%29.jpg/1280px-Rover_Mini_Cooper_2000_%28X411JOP%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/1977_Leyland_Mini_1000_Mk_IV_%2833289369728%29.jpg/1280px-1977_Leyland_Mini_1000_Mk_IV_%2833289369728%29.jpg"
+      ],
+      "category": "classic",
+      "imageSource": "Wikimedia Commons – Rover Mini Cooper 2000 (X411 JOP), az utolsó gyártott eredeti Mini, British Motor Museum. Szerző: DeFacto. CC BY-SA 4.0.",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Rover_Mini_Cooper_2000_(X411JOP).jpg"
+    },
+    {
+      "id": "r50-r53",
+      "slug": "r50-r53",
+      "name": "R50 / R52 / R53",
+      "typeCode": "R50, R52, R53",
+      "period": "2001–2008",
+      "shortDescription": "Az új Mini első generációja: Hatch (R50), Cabrio (R52), Cooper S (R53) turbófeltöltéssel.",
+      "description": "2001-ben a BMW bemutatta az új Mini-t, amely megőrizte az eredeti karaktert modern technológiával. R50: Mini One és Cooper 1.6 literes motorral (2001–2006). R52: Cabrio változat (2004–2008). R53: Cooper S turbófeltöltős 1.6 literrel (2002–2006), 163 LE. A platform a Chrysler/BMW fejlesztésű Prince motorokra épült. Az első generáció világszerte nagy sikert aratott és megalapozta a modern Mini márka helyét.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/2001_Mini_Cooper_1.jpg/960px-2001_Mini_Cooper_1.jpg",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/2001_Mini_Cooper_1.jpg/1280px-2001_Mini_Cooper_1.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/1965_Mini_Cooper-S.jpg/1280px-1965_Mini_Cooper-S.jpg"
+      ],
+      "category": "new-mini",
+      "imageSource": "Wikimedia Commons – 2001 Mini Cooper (R50). Szerző: Calreyn88. CC BY-SA 4.0.",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:2001_Mini_Cooper_1.jpg"
+    },
+    {
+      "id": "r56",
+      "slug": "r56",
+      "name": "R56",
+      "typeCode": "R56",
+      "period": "2006–2013",
+      "shortDescription": "Második generációs Hatch/Hardtop. Prince motorok, könnyebb és gazdaságosabb.",
+      "description": "Az R56 a második generációs Mini Hatch/Hardtop (2006–2013). Az első generációhoz képest könnyebb, merevebb karosszéria, új Prince 1.6 literes szívó és turbó motorok (Cooper, Cooper S), valamint 1.6 literes turbódízel (Cooper D). A Cooper S 175 LE (N18 motor 2011-től). Összesen több karosszéria is az R56 platformra épült: R55 Clubman, R57 Cabrio, R58 Coupé, R59 Roadster.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/2009_Mini_Hatch_%28R56%29_Cooper_hatchback_%2826610582445%29.jpg/960px-2009_Mini_Hatch_%28R56%29_Cooper_hatchback_%2826610582445%29.jpg",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/2009_Mini_Hatch_%28R56%29_Cooper_hatchback_%2826610582445%29.jpg/1280px-2009_Mini_Hatch_%28R56%29_Cooper_hatchback_%2826610582445%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/2001_Mini_Cooper_1.jpg/1280px-2001_Mini_Cooper_1.jpg"
+      ],
+      "category": "new-mini",
+      "imageSource": "Wikimedia Commons – 2009 Mini Hatch (R56) Cooper. Szerző: Jeremy (Flickr). CC BY 2.0.",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:2009_Mini_Hatch_(R56)_Cooper_hatchback_(26610582445).jpg"
+    },
+    {
+      "id": "r55-r61",
+      "slug": "r55-r61",
+      "name": "R55 / R57 / R58 / R59 / R60 / R61",
+      "typeCode": "R55–R61",
+      "period": "2007–2014",
+      "shortDescription": "Clubman, Cabrio, Coupé, Roadster, Countryman, Paceman – második generáció változatok.",
+      "description": "A második generáció több karosszéria-változata. R55 Clubman (2007–2014): hosszabb, ötajtós, \"barnás\" hátsó ajtók. R57 Cabrio (2009–2015). R58 Coupé (2012–2015). R59 Roadster (2012–2015). R60 Countryman (2010–2016): első Mini SUV, négyajtós, nagyobb tengelytáv. R61 Paceman (2013–2016): háromajtós crossover. Mindegyik az R56 platformon alapul, Prince motorokkal.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/2009_Mini_Hatch_%28R56%29_Cooper_hatchback_%2826610582445%29.jpg/960px-2009_Mini_Hatch_%28R56%29_Cooper_hatchback_%2826610582445%29.jpg",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/2009_Mini_Hatch_%28R56%29_Cooper_hatchback_%2826610582445%29.jpg/1280px-2009_Mini_Hatch_%28R56%29_Cooper_hatchback_%2826610582445%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/2018_Mini_Clubman_%28F54%29_Cooper_station_wagon_%282018-10-19%29_02.jpg/1280px-2018_Mini_Clubman_%28F54%29_Cooper_station_wagon_%282018-10-19%29_02.jpg"
+      ],
+      "category": "new-mini",
+      "imageSource": "Wikimedia Commons – 2009 Mini Hatch R56 Cooper. Szerző: Jeremy (Flickr). CC BY 2.0.",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:2009_Mini_Hatch_(R56)_Cooper_hatchback_(26610582445).jpg"
+    },
+    {
+      "id": "f56",
+      "slug": "f56",
+      "name": "F56 / F55",
+      "typeCode": "F56, F55",
+      "period": "2014–",
+      "shortDescription": "Harmadik generációs Hatch: F56 háromajtós, F55 ötajtós. BMW motorok.",
+      "description": "A harmadik generációs Mini Hatch 2014-ben debütált. F56: háromajtós (2014–), F55: ötajtós (2015–). Új platform (UKL1), BMW B38/B48/B47 motorok. Cooper: 1.5 literes háromhengeres turbó (136 LE), Cooper S: 2.0 literes négyhengeres (192 LE), John Cooper Works: 231 LE. 2020-tól elérhető teljesen elektromos Cooper SE (32.6 kWh). A karosszéria kissé nagyobb és merevebb az elődöknél.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Mini_F56_Hatch_Cooper_SE_Electric_Moonwalk_Grey_%282%29.jpg/960px-Mini_F56_Hatch_Cooper_SE_Electric_Moonwalk_Grey_%282%29.jpg",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Mini_F56_Hatch_Cooper_SE_Electric_Moonwalk_Grey_%282%29.jpg/1280px-Mini_F56_Hatch_Cooper_SE_Electric_Moonwalk_Grey_%282%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/2009_Mini_Hatch_%28R56%29_Cooper_hatchback_%2826610582445%29.jpg/1280px-2009_Mini_Hatch_%28R56%29_Cooper_hatchback_%2826610582445%29.jpg"
+      ],
+      "category": "new-mini",
+      "imageSource": "Wikimedia Commons – Mini F56 Hatch Cooper SE Electric (Moonwalk Grey). Szerző: Damian B Oh. CC BY-SA 4.0.",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mini_F56_Hatch_Cooper_SE_Electric_Moonwalk_Grey_(2).jpg"
+    },
+    {
+      "id": "f54-f60",
+      "slug": "f54-f60",
+      "name": "F54 / F57 / F60",
+      "typeCode": "F54, F57, F60",
+      "period": "2015–",
+      "shortDescription": "Harmadik generáció Clubman (F54), Cabrio (F57), Countryman (F60).",
+      "description": "Harmadik generációs karosszéria-változatok. F54 Clubman (2015–): megnyitott hátsó \"barnás\" ajtók, hosszabb padló, prémium kompakt kategória. F57 Cabrio (2016–): nyitott tető. F60 Countryman (2017–2024): a legnagyobb Mini, SUV, plug-in hibrid és elektromos változatokkal. Mind UKL1 platformon, BMW motorokkal és modern felszereltséggel (vezetőtámogatás, head-up, LED fények).",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/2018_Mini_Clubman_%28F54%29_Cooper_station_wagon_%282018-10-19%29_02.jpg/960px-2018_Mini_Clubman_%28F54%29_Cooper_station_wagon_%282018-10-19%29_02.jpg",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/2018_Mini_Clubman_%28F54%29_Cooper_station_wagon_%282018-10-19%29_02.jpg/1280px-2018_Mini_Clubman_%28F54%29_Cooper_station_wagon_%282018-10-19%29_02.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Mini_Countryman_%28F60%29_Cooper_S_FL_IMG_4047.jpg/1280px-Mini_Countryman_%28F60%29_Cooper_S_FL_IMG_4047.jpg"
+      ],
+      "category": "new-mini",
+      "imageSource": "Wikimedia Commons – 2018 Mini Clubman (F54) Cooper, Fremantle. Szerző: EurovisionNim. CC BY-SA 4.0. További kép: Mini Countryman (F60) Cooper S, Alexander Migl. CC BY-SA 4.0.",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Mini_Clubman_(F54)_Cooper_station_wagon_(2018-10-19)_02.jpg"
+    }
+  ]
+}

@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { useState, useEffect } from 'react'
 import { ShoppingCart, ArrowLeft, Calendar, User, MapPin, Phone, Mail, Filter } from 'lucide-react'
+import { directusAPI } from '@/lib/directus'
 
 // Mock for-sale cars data
 const forSaleCars = [
@@ -358,7 +359,7 @@ export default function ForSalePage() {
                       <div className="w-1/3 h-48 relative group">
                         <Link href={`/for-sale/${generateSlug(car.title, car.id)}`} className="block w-full h-full">
                           <img
-                            src={car.images[0]}
+                            src={directusAPI.getFileUrl(car.images[0]) || '/images/hero.png'}
                             alt={car.title}
                             className="w-full h-full object-cover cursor-pointer"
                           />

@@ -1,13 +1,15 @@
-import Link from 'next/link'
-import { History, ArrowLeft, Calendar, Award, Users, Car } from 'lucide-react'
+import Link from "next/link";
+import { History, ArrowLeft, Calendar, Award, Users, Car } from "lucide-react";
+import { directusAPI } from "@/lib/directus";
+import { HistoryTimeline } from "@/components/HistoryTimeline";
 
 // Mock historical data
 const historicalContent = [
   {
     id: 1,
-    title: 'Az eredeti Mini Cooper születése',
-    category: 'Alapítás',
-    period: '1959-1961',
+    title: "Az eredeti Mini Cooper születése",
+    category: "Alapítás",
+    period: "1959-1961",
     content: `
       <p>A Mini Cooper története 1959-ben kezdődött, amikor Alec Issigonis tervező a British Motor Corporation (BMC) számára megalkotta az eredeti Mini-t. Ez a forradalmi autó a következő újításokat hozta:</p>
       
@@ -20,17 +22,13 @@ const historicalContent = [
       
       <p class="mt-4">Az eredeti Mini 848 cm³-es motorral rendelkezett és 34 lóerőt fejlesztett. A kicsi mérete ellenére rendkívül praktikus volt, és a városi forgalomban való manőverezés egy álom.</p>
     `,
-    images: [
-      '/images/hero.png',
-      'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&h=600&fit=crop'
-    ]
+    images: ["/images/history/Morris_Mini-Minor_1959.jpg"],
   },
   {
     id: 2,
-    title: 'John Cooper és a sportos Mini Cooper',
-    category: 'Sportos fejlesztés',
-    period: '1961-1967',
+    title: "John Cooper és a sportos Mini Cooper",
+    category: "Sportos fejlesztés",
+    period: "1961-1967",
     content: `
       <p>1961-ben John Cooper, a Cooper Car Company alapítója és Formula 1-es csapat tulajdonosa felismerte a Mini sportos potenciálját. Cooper javaslatára a BMC létrehozta a Mini Cooper-t, amely jelentős fejlesztéseket kapott:</p>
       
@@ -54,17 +52,13 @@ const historicalContent = [
       
       <p class="mt-4">A Mini Cooper S lett a legikonikusabb modell, amely a versenyzésben is kiváló eredményeket ért el.</p>
     `,
-    images: [
-      'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop'
-    ]
+    images: ["/images/history/jsw-1.png"],
   },
   {
     id: 3,
-    title: 'Monte Carlo Rally győzelmek',
-    category: 'Versenyzés',
-    period: '1964-1967',
+    title: "Monte Carlo Rally győzelmek",
+    category: "Versenyzés",
+    period: "1964-1967",
     content: `
       <p>A Mini Cooper S legnagyobb sikereit a Monte Carlo Rally-ban érte el, ahol négy egymást követő évben győzött:</p>
       
@@ -89,17 +83,13 @@ const historicalContent = [
       
       <p class="mt-6">Ezek a győzelmek bebizonyították, hogy a Mini Cooper nem csak egy praktikus városi autó, hanem egy valódi sportautó is. A "Giant Killer" (óriásölő) becenevet kapta, mivel sokkal nagyobb és erősebb autókat is legyőzött.</p>
     `,
-    images: [
-      'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&h=600&fit=crop'
-    ]
+    images: ["/images/history/montecarlo.png"],
   },
   {
     id: 4,
-    title: 'A Mini kultúrában és filmekben',
-    category: 'Kultúra',
-    period: '1960-2000',
+    title: "A Mini kultúrában és filmekben",
+    category: "Kultúra",
+    period: "1960-2000",
     content: `
       <p>A Mini Cooper nem csak az autóipar, hanem a popkultúra is ikonikus szimbóluma lett. Számos filmben, sorozatban és reklámban szerepelt:</p>
       
@@ -116,17 +106,13 @@ const historicalContent = [
       
       <p class="mt-4">A Mini Cooper rajongói közösségek világszerte alakultak ki, és számos találkozót, túrát és eseményt szerveznek.</p>
     `,
-    images: [
-      'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop'
-    ]
+    images: ["/images/history/dvd.jpg"],
   },
   {
     id: 5,
-    title: 'Az új Mini Cooper korszak',
-    category: 'Modern korszak',
-    period: '2001-napjainkig',
+    title: "Az új Mini Cooper korszak",
+    category: "Modern korszak",
+    period: "2001-napjainkig",
     content: `
       <p>2001-ben a BMW, amely 1994-ben vásárolta meg a Rover Group-ot (amelyhez a Mini is tartozott), bemutatta az új Mini Cooper-t. Ez a modell megtartotta az eredeti Mini karakterét, de modern technológiával:</p>
       
@@ -149,13 +135,9 @@ const historicalContent = [
       
       <p class="mt-4">Az új Mini Cooper sikere bebizonyította, hogy az eredeti koncepció időtlen, és a modern autóiparban is helye van a kicsi, stílusos és sportos autóknak.</p>
     `,
-    images: [
-      'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&h=600&fit=crop'
-    ]
-  }
-]
+    images: ["/images/history/2025.png"],
+  },
+];
 
 export default function HistoryPage() {
   return (
@@ -180,6 +162,9 @@ export default function HistoryPage() {
           </p>
         </div>
       </div>
+
+      {/* Timeline Section */}
+      <HistoryTimeline />
 
       {/* Historical Content */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -208,13 +193,13 @@ export default function HistoryPage() {
                       <span>{item.period}</span>
                     </div>
                   </div>
-                  
+
                   <h2 className="text-2xl font-bold text-gray-900 mb-4">
                     {item.title}
                   </h2>
-                  
+
                   <div className="prose prose-gray max-w-none">
-                    <div 
+                    <div
                       className="text-gray-600 leading-relaxed"
                       dangerouslySetInnerHTML={{ __html: item.content }}
                     />
@@ -227,7 +212,10 @@ export default function HistoryPage() {
                       </h3>
                       <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                         {item.images.slice(1).map((image, index) => (
-                          <div key={index} className="h-24 bg-gray-200 rounded-lg overflow-hidden">
+                          <div
+                            key={index}
+                            className="h-24 bg-gray-200 rounded-lg overflow-hidden"
+                          >
                             <img
                               src={image}
                               alt={`${item.title} - ${index + 2}`}
@@ -245,120 +233,13 @@ export default function HistoryPage() {
         </div>
       </div>
 
-      {/* Timeline Section */}
-      <div className="bg-white py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold text-gray-900 text-center mb-12">
-            Mini Cooper Idővonal
-          </h2>
-          
-          <div className="relative">
-            {/* Timeline line */}
-            <div className="absolute left-[42%] transform -translate-x-1/2 h-full w-0.5 bg-mini-green"></div>
-            
-            {/* Timeline items */}
-            <div className="space-y-12">
-              <div className="relative flex items-center">
-                <div className="absolute left-[42%] transform -translate-x-1/2 w-4 h-4 bg-mini-green rounded-full z-10"></div>
-                <div className="w-5/12 pr-12 text-right">
-                  <h3 className="text-lg font-semibold text-gray-900">1959</h3>
-                  <p className="text-gray-600">Az első Mini Cooper megjelenése</p>
-                </div>
-                <div className="w-5/12 pl-12">
-                  <div className="bg-gray-100 p-4 rounded-lg">
-                    <p className="text-sm text-gray-700">
-                      Alec Issigonis tervezte meg az eredeti Mini-t, amely forradalmi újításokat hozott az autóiparba.
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="relative flex items-center">
-                <div className="absolute left-[42%] transform -translate-x-1/2 w-4 h-4 bg-mini-green rounded-full z-10"></div>
-                <div className="w-5/12 pr-12 text-right">
-                  <div className="bg-gray-100 p-4 rounded-lg">
-                    <p className="text-sm text-gray-700">
-                      John Cooper és a Cooper Car Company fejlesztette ki a sportosabb Mini Cooper verziókat.
-                    </p>
-                  </div>
-                </div>
-                <div className="w-5/12 pl-12">
-                  <h3 className="text-lg font-semibold text-gray-900">1961</h3>
-                  <p className="text-gray-600">Mini Cooper S bemutatása</p>
-                </div>
-              </div>
-
-              <div className="relative flex items-center">
-                <div className="absolute left-[42%] transform -translate-x-1/2 w-4 h-4 bg-mini-green rounded-full z-10"></div>
-                <div className="w-5/12 pr-12 text-right">
-                  <h3 className="text-lg font-semibold text-gray-900">1964-1967</h3>
-                  <p className="text-gray-600">Monte Carlo Rally győzelmek</p>
-                </div>
-                <div className="w-5/12 pl-12">
-                  <div className="bg-gray-100 p-4 rounded-lg">
-                    <p className="text-sm text-gray-700">
-                      A Mini Cooper S négy egymást követő évben nyerte meg a híres Monte Carlo Rally-t.
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="relative flex items-center">
-                <div className="absolute left-[42%] transform -translate-x-1/2 w-4 h-4 bg-mini-green rounded-full z-10"></div>
-                <div className="w-5/12 pr-12 text-right">
-                  <div className="bg-gray-100 p-4 rounded-lg">
-                    <p className="text-sm text-gray-700">
-                      Az eredeti Mini gyártása befejeződött, de a márka továbbra is él a BMW tulajdonában.
-                    </p>
-                  </div>
-                </div>
-                <div className="w-5/12 pl-12">
-                  <h3 className="text-lg font-semibold text-gray-900">2000</h3>
-                  <p className="text-gray-600">Az eredeti Mini utolsó példánya</p>
-                </div>
-              </div>
-
-              <div className="relative flex items-center">
-                <div className="absolute left-[42%] transform -translate-x-1/2 w-4 h-4 bg-mini-green rounded-full z-10"></div>
-                <div className="w-5/12 pr-12 text-right">
-                  <h3 className="text-lg font-semibold text-gray-900">2001</h3>
-                  <p className="text-gray-600">Új Mini Cooper bemutatása</p>
-                </div>
-                <div className="w-5/12 pl-12">
-                  <div className="bg-gray-100 p-4 rounded-lg">
-                    <p className="text-sm text-gray-700">
-                      A BMW bemutatta az új Mini Cooper-t, amely megtartotta az eredeti karaktert modern technológiával.
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="relative flex items-center">
-                <div className="absolute left-[42%] transform -translate-x-1/2 w-4 h-4 bg-mini-green rounded-full z-10"></div>
-                <div className="w-5/12 pr-12 text-right">
-                  <div className="bg-gray-100 p-4 rounded-lg">
-                    <p className="text-sm text-gray-700">
-                      Az új Mini Cooper világszerte sikert arat, és további modellek jelennek meg.
-                    </p>
-                  </div>
-                </div>
-                <div className="w-5/12 pl-12">
-                  <h3 className="text-lg font-semibold text-gray-900">2001-2024</h3>
-                  <p className="text-gray-600">Modern Mini Cooper korszak</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
       {/* Stats Section */}
       <div className="bg-mini-green text-white py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-bold text-center mb-12">
             Mini Cooper Számok
           </h2>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             <div className="text-center">
               <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
@@ -367,7 +248,7 @@ export default function HistoryPage() {
               <div className="text-3xl font-bold mb-2">5.3M+</div>
               <p className="text-green-100">Eredeti Mini gyártva</p>
             </div>
-            
+
             <div className="text-center">
               <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Award className="w-8 h-8" />
@@ -375,7 +256,7 @@ export default function HistoryPage() {
               <div className="text-3xl font-bold mb-2">4</div>
               <p className="text-green-100">Monte Carlo Rally győzelem</p>
             </div>
-            
+
             <div className="text-center">
               <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Users className="w-8 h-8" />
@@ -383,7 +264,7 @@ export default function HistoryPage() {
               <div className="text-3xl font-bold mb-2">100+</div>
               <p className="text-green-100">Mini klub világszerte</p>
             </div>
-            
+
             <div className="text-center">
               <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
                 <History className="w-8 h-8" />
@@ -395,5 +276,5 @@ export default function HistoryPage() {
         </div>
       </div>
     </div>
-  )
-} 
+  );
+}
